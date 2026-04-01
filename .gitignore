@@ -1,0 +1,38 @@
+# Visual Studio
+
+.vs/
+*.user
+*.suo
+
+# Build
+
+bin/
+obj/
+
+# Rider / VS Code
+
+.idea/
+.vscode/
+
+# Node
+
+node_modules/
+.next/
+dist/
+out/
+
+# Env
+
+.env
+.env.*
+!.env.example
+
+# Logs
+
+logs/
+*.log
+
+# OS
+
+.DS_Store
+Thumbs.db

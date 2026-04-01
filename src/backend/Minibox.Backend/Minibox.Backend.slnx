@@ -1,0 +1,24 @@
+<Solution>
+  <Folder Name="/apps/">
+    <Project Path="Minibox.Api/Minibox.Api.csproj" />
+  </Folder>
+  <Folder Name="/core/">
+    <Project Path="Minibox.Abstractions/Minibox.Abstractions.csproj" />
+    <Project Path="Minibox.Application/Minibox.Application.csproj" />
+    <Project Path="Minibox.Contracts/Minibox.Contracts.csproj" />
+    <Project Path="Minibox.Domain/Minibox.Domain.csproj" />
+  </Folder>
+  <Folder Name="/infrastructure/">
+    <Project Path="Minibox.Infrastructure/Minibox.Infrastructure.csproj" />
+    <Project Path="Minibox.Persistence/Minibox.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/shared/">
+    <Project Path="Minibox.SharedInfrastructure/Minibox.SharedInfrastructure.csproj" />
+    <Project Path="Minibox.SharedKernel/Minibox.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="Minibox.ArchitectureTests/Minibox.ArchitectureTests.csproj" />
+    <Project Path="Minibox.IntegrationTests/Minibox.IntegrationTests.csproj" />
+    <Project Path="Minibox.UnitTests/Minibox.UnitTests.csproj" />
+  </Folder>
+</Solution>

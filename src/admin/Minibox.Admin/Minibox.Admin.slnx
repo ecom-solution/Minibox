@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Minibox.Web.Admin/Minibox.Web.Admin.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
